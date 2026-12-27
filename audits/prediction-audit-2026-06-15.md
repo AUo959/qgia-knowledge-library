@@ -77,6 +77,11 @@ All three actor cards in `actor-cards.md` retained `"validation_status": "draft"
 
 ### 2.2 Calibration Assessment
 
+> **Correction (2026-12-27):** The scores above are computed correctly, but they do not show skill. A mean of 0.247 over
+> four forecasts can't be told apart from the 0.250 of always saying 50%. These forecasts were also first committed on
+> 2026-05-04, after at least three of the four outcomes were settled (2026-03-05, and 2026-04-29 for the two 60-day
+> thresholds). The original assessment is kept below as written.
+
 **Overall:** Acceptable performance. The mean Brier score of 0.247 sits just below the random baseline of 0.250 — a modest but real skill signal for a 4-scenario resolved set.
 
 **Pattern: Systematic underconfidence on Iranian escalation**

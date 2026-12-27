@@ -296,20 +296,19 @@ Not true quantum computing, but classical algorithms inspired by quantum mechani
 
 ### Forecast Accuracy
 
-**QGIA Target**: 84.7% accuracy for 12-month forecasts
+**QGIA Record**: No accuracy figure has been established; see the [Forecast Record](../README.md#forecast-record).
 
 **Measurement**:
 - **Brier Score**: \((\text{forecast} - \text{outcome})^2\) averaged over forecasts
 - Lower is better (perfect = 0, worst = 1)
-- QGIA Brier Score: ~0.153 (well-calibrated)
 
 **Calibration Curve**:
 - When we say "70% probability", does it occur ~70% of the time?
-- QGIA calibration: Within ±5% across probability bins
+- QGIA calibration: Not established; too few forecasts have been scored
 
 ### Warning Lead Time
 
-**QGIA Average**: 127 days warning before major crises
+**QGIA Average**: Not measured
 
 **Measurement**:
 - Time from first alert (probability crosses threshold) to event onset

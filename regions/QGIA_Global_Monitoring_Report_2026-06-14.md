@@ -261,4 +261,4 @@ Virginia voters approved congressional redistricting favorable to Democrats. Tho
 *Report compiled: 2026-06-14T18:27:00 EDT | QGIA Global Monitoring Division*
 *All intelligence from open-source collection (OSINT stack: Al Jazeera, Reuters, BBC, AP, ISW, IMF, Wood Mackenzie, ACLED)*
 *OSIQP v4.2.1 | ABCP confidence composite reflects ensemble-weighted outputs across Lanchester, Bayesian, GNN, Neural ODE, and SMC models*
-*84.7% 12-month forecast accuracy | 127-day warning lead time | 93% mission success rate*
+*Correction (2026-12-27): this report originally ended with performance figures of 84.7% forecast accuracy, a 127-day warning lead time and 93% mission success. No scored record supports them, so they were removed. See the [Forecast Record](../README.md#forecast-record).*

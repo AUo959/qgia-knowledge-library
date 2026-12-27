@@ -13,7 +13,9 @@
 
 ## Overview
 
-Comprehensive knowledge repository for quantum-inspired geopolitical intelligence analysis. This library is the curated domain corpus for the QGIA operational environment, while the sibling `qgia-knowledge-spine` repository owns the methodology, taxonomy, and backbone layer. Together they support 551 personnel processing 500TB daily multi-source intelligence with 94.7% accuracy and 84.7% 12-month forecast accuracy.
+Comprehensive knowledge repository for quantum-inspired geopolitical intelligence analysis. This library is the curated domain corpus for the QGIA operational environment, while the sibling `qgia-knowledge-spine` repository owns the methodology, taxonomy, and backbone layer.
+
+QGIA is a simulated institution in the Orion Station setting. Its staff, budget and processing figures describe that simulation, not a real agency. Its forecasts concern real events, and their results so far are in the [Forecast Record](#forecast-record).
 
 The library now also owns the bootstrap machine-readable closed-loop artifacts
 for evidence intake and outcome adjudication. This is a repo-local adoption of
@@ -133,7 +135,7 @@ Planned additions: `07-historical-databases`, `10-collaboration-networks`, and `
 - **Private Sector Liaison**: Commercial imagery, technical expertise, data feeds
 
 ### 11. Technology Systems
-- **OSIQP Architecture**: 156 qubit-equivalent system, 94.7% sentiment accuracy, <50ms latency
+- **OSIQP Architecture**: 156 qubit-equivalent system, <50ms latency (simulated specification)
 - **Quantum Frameworks**: QSFE, EDM, ABCP, RPRN, TCA specifications (see `/11-technology-systems/`)
 - **Data Infrastructure**: 500TB daily processing pipeline, ETL workflows, data lakes
 - **Computation**: Distributed computing, GPU clusters, quantum error correction
@@ -174,16 +176,31 @@ Planned additions: `07-historical-databases`, `10-collaboration-networks`, and `
 - Models time-to-event distributions
 - Identifies inflection points in escalation trajectories
 
-### Performance Metrics
+### Simulated Institution Profile
+
+These figures describe QGIA inside the simulation. None of them is a measurement.
 
 - **Personnel**: 551 analysts across 4 divisions
 - **Budget**: $2.847B annually
 - **Processing**: 500TB daily multi-source intelligence
-- **Sentiment Accuracy**: 94.7% (OSIQP)
 - **Latency**: <50ms (OSIQP)
-- **12-Month Forecast Accuracy**: 84.7%
-- **Early Warning Lead Time**: 127 days average
-- **Mission Success Rate**: 93%
+
+### Forecast Record
+
+As of 2026-12-27, too few forecasts have been scored to support any accuracy figure.
+
+| Forecasts | Result | What it shows |
+|---|---|---|
+| Two issued 2026-06-08 that have come due | One scored (Donbas, Brier 0.1521); one ambiguous and unscored (Venezuela) | One forecast is too few to judge |
+| Four Iran war forecasts, baseline dated 2026-04-19 | Mean Brier 0.247 in the [June audit](audits/prediction-audit-2026-06-15.md); always saying 50% scores 0.25 | No evidence of skill. They were first committed on 2026-05-04, after at least three of the four outcomes were already settled |
+
+The Iran war forecasts are not in `data/truth/outcome-ledger.jsonl`. They are also separate from the four Iran
+regime forecasts issued on 2026-06-08, which stay open until 2027-06-08.
+
+Earlier versions of this page stated 84.7% 12-month forecast accuracy, 94.7% sentiment accuracy, a 127-day average
+warning lead time and a 93% mission success rate. The 84.7% figure has been here since the repository was created
+(2026-02-15). A later ORIONCORE specification attributes it to "721 predictions, 611 correct", but no record of those
+predictions has been found in the Aurora repositories. No measurements behind the other three figures are held here.
 
 ## Closed-Loop Artifacts
 

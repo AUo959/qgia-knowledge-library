@@ -165,7 +165,7 @@ This document identifies 24 critical gaps in the QGIA Knowledge Library requirin
 ### 8. Forecast Performance Tracking System
 **Location**: `/09-validation-metrics/performance-tracking/`
 **Priority**: HIGH
-**Rationale**: "Trust but verify" - systematic tracking validates claimed 84.7% accuracy and identifies improvement areas.
+**Rationale**: "Trust but verify" - systematic tracking is needed before any accuracy figure can be stated (an earlier 84.7% claim had no scored record behind it), and it identifies improvement areas.
 
 **Required Content**:
 - Automated forecast capture from analyst reports
