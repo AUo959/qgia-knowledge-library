@@ -266,7 +266,7 @@ Tier III (Monitoring):
 - **Accuracy**: Post-event validation
 - **Clarity**: Was message unambiguous?
 
-**QGIA Standards**: 95% timeliness, 90% relevance, 84.7% accuracy (12-month forecasts).
+**QGIA Standards** (targets, not measured results): 95% timeliness, 90% relevance. No forecast accuracy figure has been established; see the [Forecast Record](../README.md#forecast-record).
 
 ### 7.2 Requirement Refinement
 
@@ -329,7 +329,7 @@ Tier III (Monitoring):
 **EDM** (Entanglement Dynamics Mapper):
 - Track cascading effects across alliance networks
 - Non-local correlations (e.g., Taiwan crisis → NATO cohesion)
-- 127-day average warning lead time
+- Warning lead time: not measured
 
 **ABCP** (Adaptive Bayesian Conflict Predictor):
 - Real-time probability distribution updates
