@@ -135,7 +135,7 @@ Planned additions: `07-historical-databases`, `10-collaboration-networks`, and `
 - **Private Sector Liaison**: Commercial imagery, technical expertise, data feeds
 
 ### 11. Technology Systems
-- **OSIQP Architecture**: 156 qubit-equivalent system, <50ms latency (simulated specification)
+- **OSIQP Architecture**: 156 qubit-equivalent system, <50ms latency (stated specification, not measured)
 - **Quantum Frameworks**: QSFE, EDM, ABCP, RPRN, TCA specifications (see `/11-technology-systems/`)
 - **Data Infrastructure**: 500TB daily processing pipeline, ETL workflows, data lakes
 - **Computation**: Distributed computing, GPU clusters, quantum error correction
@@ -200,7 +200,7 @@ regime forecasts issued on 2026-06-08, which stay open until 2027-06-08.
 Earlier versions of this page stated 84.7% 12-month forecast accuracy, 94.7% sentiment accuracy, a 127-day average
 warning lead time and a 93% mission success rate. The 84.7% figure has been here since the repository was created
 (2026-02-15). A later ORIONCORE specification attributes it to "721 predictions, 611 correct", but no record of those
-predictions has been found in the Aurora repositories. No measurements behind the other three figures are held here.
+predictions has been found in the Aurora repositories, so its source is unknown. So is the source of the other three.
 
 ## Closed-Loop Artifacts
 
