@@ -107,11 +107,11 @@ class KnowledgeContractTests(unittest.TestCase):
             ],
         )
 
-    def test_bootstrap_evidence_ledger_allows_empty_history(self) -> None:
+    def test_evidence_ledger_is_valid(self) -> None:
         failures = knowledge_contract.validate_evidence_ledger(REPO_ROOT)
         self.assertEqual(failures, [])
 
-    def test_bootstrap_outcome_ledger_allows_empty_history(self) -> None:
+    def test_outcome_ledger_is_valid(self) -> None:
         failures = knowledge_contract.validate_outcome_ledger(REPO_ROOT)
         self.assertEqual(failures, [])
 

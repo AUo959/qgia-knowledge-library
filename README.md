@@ -192,9 +192,10 @@ The library is authoritative for the following machine-readable artifacts:
 - `data/intake/evidence-ledger.jsonl` — append-only intake of live evidence records
 - `data/truth/outcome-ledger.jsonl` — append-only outcome adjudication records tied to forecasts
 
-Current state: bootstrap. The artifacts are present and validated in this repo,
-but the operational loop still depends on the matching spine-side forecast,
-prior, calibration, and resolution-policy surfaces.
+Current state: the first two outcomes, for forecasts issued on 2026-06-08, were
+adjudicated on 2026-12-27. Outcomes follow the resolution policy in
+`qgia-knowledge-spine`, whose `scripts/score_forecasts.py` lists forecasts that
+are due and builds the calibration report from this ledger.
 
 ## Document Status
 
